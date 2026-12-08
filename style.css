@@ -2,6 +2,9 @@
     padding: 0%;
     margin: 0%;
 }
+html{
+    width: 100%;
+}
 body{
     width: 100%;
     min-height: 100vh;
@@ -10,6 +13,7 @@ body{
     align-items: center;
 
     background-image: url( counter.jpg);
+    background-size:contain;
 }
 .box{
     display: flex;
@@ -18,7 +22,6 @@ body{
     align-items: center;
     height: 400px;
     width: 400px;
-    border: 1px solid black;
 
     gap: 50px;
     border-radius: 10px;
@@ -31,6 +34,7 @@ body{
   #FBF5B7,
   #AA771C
 );
+box-shadow: 0px 5px 10px rgba(212, 175, 55, 0.5);
 }
 .text{
     font-size: 40px;
